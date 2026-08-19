@@ -1,0 +1,84 @@
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+venv/
+env/
+.env/
+.venv/
+
+# Environment variables
+.env
+.flaskenv
+
+# Flask / SQLAlchemy
+instance/
+*.db
+*.sqlite3
+
+# Migrations (keep structure, ignore pycache)
+migrations/__pycache__/
+migrations/versions/__pycache__/
+
+# pytest / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# ========================
+# Node / React
+# ========================
+node_modules/
+package-lock.json
+hungrybird-frontend/node_modules/
+hungrybird-frontend/build/
+hungrybird-frontend/.env.local
+hungrybird-frontend/.env.development.local
+hungrybird-frontend/.env.test.local
+hungrybird-frontend/.env.production.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ========================
+# IDE / Editor
+# ========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# ========================
+# OS
+# ========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
